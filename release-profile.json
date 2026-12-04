@@ -1,8 +1,7 @@
 {
   "service": "artifacts",
-  "candidate_repository": "Query-farm/vgi-cloudflare-artifacts",
+  "repository": "Query-farm/vgi-cloudflare-artifacts",
   "bin": "vgi-cloudflare-artifacts-worker",
   "entry": "src/entries/artifacts.ts",
-  "version": "0.1.0",
-  "published": false
+  "version": "0.1.0"
 }
